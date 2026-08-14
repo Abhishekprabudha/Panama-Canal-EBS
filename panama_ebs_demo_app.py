@@ -7,10 +7,10 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-st.set_page_config(page_title="Panama Canal EBS Demo", layout="wide")
+st.set_page_config(page_title="Panama Canal EBS ", layout="wide")
 
 # -----------------------------
-# Demo data aligned to uploaded scenario docs
+#  data aligned to uploaded scenario docs
 # -----------------------------
 SLOT_CONFIG = {
     "Neopanamax": {"Special Period": 1, "Period 1 (90 Days)": 0, "LoTSA ≤50 Days": 3, "Period 1A (30–15 Days)": 3, "Period 2 (14–8 Days)": 2, "Auctions": 1, "Total": 10},
@@ -312,7 +312,7 @@ def render_executive_overview() -> None:
     with right:
         render_slot_distribution()
 
-    st.markdown("### What this demo showcases")
+    st.markdown("### What this  showcases")
     st.write(
         "A no-video EBS operations twin covering dynamic slot management, N-07 rule evaluation, standard booking changes, special competition, auction release, slot ownership history, pricing transitions, and end-to-end auditability."
     )
@@ -464,7 +464,7 @@ def render_audit_console() -> None:
         return
     st.dataframe(pd.DataFrame(st.session_state.audit_log), use_container_width=True, hide_index=True)
 
-    st.markdown("##### Integration touchpoints reflected in the demo")
+    st.markdown("##### Integration touchpoints reflected in the ")
     st.write("- Billing: booking fees, penalties, auction values, credits")
     st.write("- VUMPA: visit registration and guarantee alignment")
     st.write("- EVTMS: schedule and operational synchronization")
@@ -474,11 +474,11 @@ def render_audit_console() -> None:
 def main() -> None:
     init_state()
 
-    st.title("🚢 Panama Canal — Enhanced Booking System Demo")
+    st.title("🚢 Panama Canal — Enhanced Booking System ")
     st.caption("Interactive no-video operations twin for Dynamic Slot Management, booking workflows, competition, auction, pricing history, and auditability.")
 
     with st.sidebar:
-        st.header("Demo Navigation")
+        st.header(" Navigation")
         page = st.radio(
             "Select module",
             [
@@ -493,7 +493,7 @@ def main() -> None:
         )
         st.session_state.selected_scenario = page
         st.divider()
-        if st.button("Reset Demo State", use_container_width=True):
+        if st.button("Reset  State", use_container_width=True):
             for key in list(st.session_state.keys()):
                 del st.session_state[key]
             st.rerun()
